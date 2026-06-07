@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# temp files
+process_signature.py
+Video Project.mp4
+public/profile_360_composite.png
